@@ -1,17 +1,17 @@
 [%
     T = {
-        title = "Generera PIN-koder",
-        description = "Generera fyrsiffriga PIN-koder som lösenord för angivna kundkategorier. (Lokal institutionsfunktion)",
-        home = "Hem",
-        plugins = "Plugins",
-        configuration = "Inställningar",
-        back = "Tillbaka",
-        save = "Spara inställningar",
-        config_label = "Kundkategorier för vilka en fyrsiffrig PIN-kod ska genereras som lösenord (kommaseparerat, t.ex. HENKILO,LAPSI): ",
-        upgrade_status = "Uppgraderingsstatus",
-        last_upgraded = "Plugin uppgraderades senast på detta system den",
-        never_upgraded = "Plugin har aldrig uppgraderats.",
-        password_generated = "PIN-lösenord genererat!",
-        password_generation_failed = "Lösenordsgenerering misslyckades!"
+        configure_1                                = "IntranetUserJS: Generera PIN-koder - Konfiguration",
+        configure_2                                = "Hem",
+        configure_3                                = "Plugins",
+        configure_4                                = "&rsaquo; Generera PIN-koder &rsaquo; Konfiguration",
+        configure_5                                = "Låntagarkategorier för vilka en fyrsiffrig PIN-kod genereras som lösenord (kommaseparerade, t.ex. HENKILO,LAPSI):",
+        configure_6                                = "Spara konfiguration",
+        configure_7                                = "Uppgraderingsstatus",
+        configure_8                                = "Pluginet har aldrig uppgraderats.",
+        configure_9                                = "Pluginet uppgraderades senast i detta system den",
+        configure_10                               = "PIN-lösenord genererat!",
+        configure_11                               = "Lösenordsgenerering misslyckades!",
+        viewjs_1                                   = "IntranetUserJS: Generera PIN-koder",
+        viewjs_2                                   = "&rsaquo; GeneratePin &rsaquo; Visa JS-verktyg",
     }
 %]

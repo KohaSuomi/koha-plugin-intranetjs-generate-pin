@@ -5,14 +5,14 @@
     [% PROCESS "$PLUGIN_DIR/i18n/default.inc" %]
 [% END %]
 [% INCLUDE 'doc-head-open.inc' %]
- <title>[% T.title %] - [% T.configuration %]</title>
+ <title>[% T.configure_1 %]</title>
 [% INCLUDE 'doc-head-close.inc' %]
 </head>
 <body>
 [% INCLUDE 'header.inc' %]
 [% INCLUDE 'cat-search.inc' %]
 
-<div id="breadcrumbs"><a href="/cgi-bin/koha/mainpage.pl">[% T.home %]</a> &rsaquo; <a href="/cgi-bin/koha/plugins/plugins-home.pl">[% T.plugins %]</a> &rsaquo; [% T.title %] &rsaquo; [% T.configuration %]</div>
+<div id="breadcrumbs"><a href="/cgi-bin/koha/mainpage.pl">[% T.configure_2 %]</a> &rsaquo; <a href="/cgi-bin/koha/plugins/plugins-home.pl">[% T.configure_3 %]</a> [% T.configure_4 %]</div>
 
 <div id="doc3" style="margin-left: 10px;">
 
@@ -24,26 +24,25 @@
 
         <p>
 
-        <label for="config_param_a">[% T.config_label %]</label>
+        <label for="config_param_a">[% T.configure_5 %]</label>
         <input type="text" name="config_param_a" size="50" value="[% config_param_a %]" />
 
         <p>
 
         <input type="hidden" name="save" value="1" />
 
-        <input type="submit" value="[% T.save %]" />
+        <input type="submit" value="[% T.configure_6 %]" />
     </form>
 
     <hr/>
 
     <p>
-        <h5>[% T.upgrade_status %]</h5>
+        <h5>[% T.configure_7 %]</h5>
         [% IF last_upgraded %]
-            [% T.last_upgraded %] [% last_upgraded | $KohaDates with_hours => 1 %]
+            [% T.configure_9 %] [% last_upgraded | $KohaDates with_hours => 1 %]
         [% ELSE %]
-            [% T.never_upgraded %]
+            [% T.configure_8 %]
         [% END %]
     </p>
 
 [% INCLUDE 'intranet-bottom.inc' %]
-

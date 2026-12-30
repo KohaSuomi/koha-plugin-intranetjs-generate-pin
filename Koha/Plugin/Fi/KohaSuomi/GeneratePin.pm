@@ -30,13 +30,16 @@ sub get_localized_metadata {
     my ($self) = @_;
     my $lang = C4::Languages::getlanguage($self->{cgi}) || 'en';
     my ($name, $description);
-    $name = "IntranetUserJS: Generate PIN codes";
+    
 
     if ( $lang eq 'sv-SE' ) {
+        $name = "IntranetUserJS: Generera PIN-koder";
         $description = "Generera fyrsiffriga PIN-koder som lösenord för angivna kundkategorier.";
     } elsif ( $lang eq 'fi-FI' ) {
+        $name = "IntranetUserJS: Luo PIN-koodeja";
         $description = "Luo määritetyille asiakastyypeille nelinumeroiset PIN-koodit salasanaksi. (Paikalliskannat)";
     } else {
+        $name = "IntranetUserJS: Generate PIN codes";
         $description = "Generate four-digit PIN codes as passwords for specified patron categories.";
     }
 
